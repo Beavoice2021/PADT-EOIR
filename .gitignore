@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+npm-debug.log
